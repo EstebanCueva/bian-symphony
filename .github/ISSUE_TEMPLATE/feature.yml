@@ -1,0 +1,50 @@
+name: Feature
+description: Request a user-facing or platform capability.
+title: "[FEATURE] "
+labels:
+  - "type:feature"
+  - "status:needs-context"
+body:
+  - type: input
+    id: task-id
+    attributes:
+      label: Task identifier
+      description: Use SYM-### or BIAN-### when known.
+      placeholder: SYM-001
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: Describe the outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: business-reason
+    attributes:
+      label: Business reason
+      description: Explain why this feature matters.
+    validations:
+      required: true
+  - type: textarea
+    id: in-scope
+    attributes:
+      label: In scope
+      description: List what belongs in this task.
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: List what must not be done.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: List testable criteria.
+    validations:
+      required: true

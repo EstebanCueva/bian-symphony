@@ -1,0 +1,8 @@
+# Default repository ownership.
+* @EstebanCueva
+
+# Governance and architecture require owner review.
+/AGENTS.md @EstebanCueva
+/WORKFLOW.md @EstebanCueva
+/docs/ @EstebanCueva
+/.github/ @EstebanCueva

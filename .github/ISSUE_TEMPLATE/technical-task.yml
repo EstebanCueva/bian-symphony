@@ -1,0 +1,45 @@
+name: Technical task
+description: Request bounded technical work.
+title: "[TASK] "
+labels:
+  - "type:task"
+  - "status:needs-context"
+body:
+  - type: input
+    id: task-id
+    attributes:
+      label: Task identifier
+      placeholder: SYM-001
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: Include architecture, security, and scope constraints.
+    validations:
+      required: true
+  - type: textarea
+    id: expected-files
+    attributes:
+      label: Files expected to change
+    validations:
+      required: true
+  - type: textarea
+    id: validations
+    attributes:
+      label: Required validations
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+    validations:
+      required: true
