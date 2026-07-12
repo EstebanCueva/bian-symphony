@@ -1,0 +1,38 @@
+name: Architecture decision request
+description: Request an architecture decision or ADR.
+title: "[ADR] "
+labels:
+  - "type:architecture"
+  - "status:needs-context"
+body:
+  - type: input
+    id: decision-title
+    attributes:
+      label: Decision title
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What forces make a decision necessary?
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options considered
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Recommendation
+    validations:
+      required: true
+  - type: textarea
+    id: consequences
+    attributes:
+      label: Consequences
+    validations:
+      required: true
